@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan If Else</title>
+</head>
+<body>
+    <h1>Latihan Logika Keputusan (if - else)</h1>
+    <p>Masukkan nilai ujian, lalu klik tombol untuk cek status kelulusan</p>
+    <input type="number" id="nilai" placeholder="Masukkan nilai (0-100)">
+    <button onclick="cekKelulusan()">Cek Kelulusan</button>
+
+    <script>
+        function cekKelulusan() {
+            let nilai = document.getElementById("nilai").value;
+            nilai = parseInt(nilai);
+
+            if (isNaN(nilai) || nilai < 0 || nilai > 100) {
+                console.log("Nilai tidak valid! Harus antara 0 - 100.");
+                return;
+            }
+
+            if (nilai >= 60) {
+                console.log("Selamat, Anda Lulus!");
+            } else {
+                console.log("Maaf, Anda Tidak Lulus.");
+            }
+        }
+    </script>
+</body>
+</html>

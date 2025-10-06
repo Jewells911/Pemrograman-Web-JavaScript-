@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latihan variabel & tipe data</title>
+</head>
+<body>
+    <div class="container">
+        <h1>latihan variable & tipe data</h1>
+        <p>klik tombol untuk menjalankan latihan. Hasilnya bisa di lihat di console (F12 -> console)</p>
+        <button class="btn-run" onclick="runExercises()">jalankan latihan</button>
+    </div>
+    <script>
+        function runExercises() {
+            console.clear();
+
+            // soal 1: const
+            const universitas = "Universitas muhammadiyah kalimnatan timur";
+            console.log("Nama universitas", universitas);
+
+            // soal 2: let
+            let jumlahMahasiswa = 50;
+            jumlahMahasiswa = jumlahMahasiswa + 5;
+            console.log("Jumlah mahasiswa sekarang", jumlahMahasiswa);
+
+            // soal 3: string
+            let namaLengkap = "Eka Julya Khusnunnisa";
+            console.log("halo, nama saya:", namaLengkap);
+
+            // soal 4 : number
+            let angka1 = 10;
+            let angka2 = 5;
+            console.log("hasil penjumlahan:", angka1 + angka2);
+            console.log("hasil pengurangan:", angka1 - angka2);
+            console.log("hasil perkalian:", angka1 * angka2);
+            console.log("hasil pembagian:", angka1 / angka2);
+
+            // soal 5: boolean
+            let nilaiUjian = 80;
+            let lulus = nilaiUjian >= 70;
+            console.log("apakah lulus?", lulus);
+        }
+    </script>
+</body>
+</html>
